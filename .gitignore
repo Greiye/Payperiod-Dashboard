@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# real transaction data stays on your machine
+src/data/local.js
